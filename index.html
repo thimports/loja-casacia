@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>CASA & CIA | Utensílios com Design</title>
+    <meta name="description" content="CASA & CIA - Utensílios com design e qualidade para sua casa. Frete grátis para todo o Brasil.">
+    <meta name="author" content="CASA & CIA" />
+    <meta name="keywords" content="CASA & CIA, utensílios, casa, cozinha, design, qualidade">
+
+    <meta property="og:type" content="website" />
+    
+    
+
+    <meta name="twitter:card" content="summary_large_image" />
+    
+    
+    
+    <!-- Google Fonts - Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Capture fbclid IMMEDIATELY before any JS framework loads -->
+    <script>
+      (function() {
+        try {
+          var url = new URL(window.location.href);
+          var fbclid = url.searchParams.get('fbclid');
+          if (fbclid) {
+            var creationTime = Date.now();
+            var fbc = 'fb.1.' + creationTime + '.' + fbclid;
+            
+            // Store in ALL possible locations for maximum persistence
+            localStorage.setItem('_fbc_stored', fbc);
+            localStorage.setItem('_fbc_timestamp', creationTime.toString());
+            localStorage.setItem('_fbclid_raw', fbclid);
+            sessionStorage.setItem('fbclid', fbclid);
+            sessionStorage.setItem('_fbc_session', fbc);
+            
+            // Set cookie with proper attributes
+            var expires = new Date(Date.now() + 90 * 24 * 60 * 60 * 1000).toUTCString();
+            var hostname = window.location.hostname;
+            var domainParts = hostname.split('.');
+            var rootDomain = domainParts.length > 2 ? '.' + domainParts.slice(-2).join('.') : hostname;
+            document.cookie = '_fbc=' + fbc + '; expires=' + expires + '; path=/; domain=' + rootDomain + '; SameSite=Lax';
+            
+            console.log('[FBC] Captured fbclid immediately:', fbclid);
+          }
+        } catch(e) {
+          console.warn('[FBC] Error capturing fbclid:', e);
+        }
+      })();
+    </script>
+    
+    <!-- Meta Pixel Code - Initialized dynamically from database -->
+    <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      // Pixel will be initialized dynamically by FacebookPixelTracker component
+    </script>
+    <!-- End Meta Pixel Code -->
+    
+    <!-- UTMify Tracking -->
+    <script src="https://cdn.utmify.com.br/scripts/utms/latest.js" data-utmify-prevent-xcod-sck data-utmify-prevent-subids async defer></script>
+    <script>
+      window.pixelId = "69408e896bb07533713269c5";
+      var a = document.createElement("script");
+      a.setAttribute("async", "");
+      a.setAttribute("defer", "");
+      a.setAttribute("src", "https://cdn.utmify.com.br/scripts/pixel/pixel.js");
+      document.head.appendChild(a);
+    </script>
+    
+  <link rel="icon" type="image/png" href="https://storage.googleapis.com/gpt-engineer-file-uploads/qKMK2YP5xQbF7YqAI64j1xsplP92/uploads/1770071737126-Amale_10__1_-removebg-preview (1).png">
+  <meta property="og:title" content="Amalê | Utensílios com Design">
+  <meta name="twitter:title" content="Amalê | Utensílios com Design">
+  <meta property="og:description" content="Amalê - Utensílios com design e qualidade para sua casa. Frete grátis para todo o Brasil.">
+  <meta name="twitter:description" content="Amalê - Utensílios com design e qualidade para sua casa. Frete grátis para todo o Brasil.">
+</head>
+
+  <body>
+    <!-- Meta Pixel noscript fallback -->
+    <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1490915822062347&ev=PageView&noscript=1" /></noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
